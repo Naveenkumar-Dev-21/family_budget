@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A11CB" />
+      <stop offset="100%" stop-color="#2575FC" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="80" y="100" width="352" height="312" rx="32" fill="url(#gradient)" filter="url(#shadow)"/>
+  <circle cx="256" cy="180" r="50" fill="white" opacity="0.9"/>
+  <path d="M256 150V210M236 170H276M236 190H276" stroke="#6A11CB" stroke-width="10" stroke-linecap="round"/>
+  <rect x="120" y="250" width="272" height="30" rx="10" fill="white" opacity="0.7"/>
+  <rect x="120" y="300" width="200" height="30" rx="10" fill="white" opacity="0.7"/>
+  <rect x="120" y="350" width="150" height="30" rx="10" fill="white" opacity="0.7"/>
+</svg> 
